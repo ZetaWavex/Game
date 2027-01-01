@@ -1,0 +1,21 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "downloadUrl": "https://game.zztxorg.dpdns.org/release/app-release.apk",
+  "notes": "首个发布版本",
+  "releaseDate": "2026-12-28",
+  "history": [
+    {
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "date": "2026-12-28",
+      "notes": [
+        "首个发布版本",
+        "完整的一楼房间、门外空地与圣所场景",
+        "近战连击、按住式闪现摇杆、丧尸砸门与上楼",
+        "门与水晶耐久、昼夜循环、治疗包掉落",
+        "开始界面、控制台与多种游玩模式"
+      ]
+    }
+  ]
+}

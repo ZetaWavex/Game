@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#060906">
+<title>末日丧尸 · 下载</title>
+<meta name="description" content="末日丧尸：一款用 Kotlin + Jetpack Compose 手写的横屏 Android 动作小游戏，所有场景、角色与特效均由 Canvas 逐帧绘制。">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="末日丧尸 · 下载">
+<meta property="og:description" content="Kotlin + Jetpack Compose 手写的横屏 Android 动作小游戏，全部由 Canvas 逐帧绘制。">
+<meta property="og:image" content="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#top">
+    <img class="brand-icon" src="favicon.png" alt="末日丧尸" width="26" height="26">
+    <span class="brand-name">末日丧尸</span>
+  </a>
+  <nav class="topnav">
+    <a href="#features">特性</a>
+    <a href="#changelog">版本</a>
+    <a href="#install">安装</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-head">
+      <img class="hero-icon" src="favicon.png" alt="末日丧尸 应用图标" width="96" height="96">
+      <div class="hero-heading">
+        <p class="eyebrow">Kotlin · Jetpack Compose · 横屏动作</p>
+        <h1 class="hero-title">末日丧尸</h1>
+      </div>
+    </div>
+    <p class="hero-sub">你在末日中守着一枚水晶。深渊里不断爬出丧尸，砸门、闯入、围攻你和你的水晶；你也可以出门，穿过空地，一路杀到敌方水晶面前将它击碎。</p>
+    <div class="hero-meta">
+      <span class="pill pill-version">v<span data-field="versionName">1.0.0</span></span>
+      <span class="pill" data-size hidden></span>
+      <span class="pill">Android 7.0+</span>
+      <span class="pill">横屏</span>
+      <span class="pill">离线单机</span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-primary" data-download href="release/app-release.apk" download>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v11m0 0 4.5-4.5M12 14 7.5 9.5M5 17.5v1.5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        下载安装包
+      </a>
+      <button class="btn btn-ghost" data-copy type="button">复制下载链接</button>
+    </div>
+    <p class="hero-note">当前版本 <span data-field="notes">首个发布版本</span> · 安装前请在系统设置中允许「未知来源」安装</p>
+  </section>
+
+  <section class="section" id="features">
+    <div class="section-head">
+      <h2>特性</h2>
+      <p>没有引擎，没有第三方库，全部由代码与矢量图形绘制。</p>
+    </div>
+    <div class="grid">
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 15l4-4 3 3 4-5 7 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <h3>纯 Canvas 渲染</h3>
+        <p>场景、角色与特效均由 <code>DrawScope</code> 逐帧绘制，无位图素材，缩放不失真。</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 6v6l4 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <h3>实时昼夜循环</h3>
+        <p>游戏时间以每秒 10 分钟推进，入夜后画面逐层压暗，深夜时暗度达到最高。</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 20l6-6M14 4l6 6-3 3-6-6 3-3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>连击与闪现</h3>
+        <p>连击层数越高出拳越快，最多五层；按住闪现拖拽方向，松手即向该方向突进。</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>耐久与攻防</h3>
+        <p>门与水晶拥有独立耐久，丧尸会砸门、上楼、围攻；水晶被摧毁即告失败。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="changelog">
+    <div class="section-head">
+      <h2>版本记录</h2>
+      <p>数据来自站点的 <code>version.json</code>，应用内更新提示使用同一份信息。</p>
+    </div>
+    <ol class="timeline" data-changelog>
+      <li class="timeline-item">
+        <span class="timeline-dot" aria-hidden="true"></span>
+        <div class="timeline-body">
+          <div class="timeline-head">
+            <h3>v1.0.0</h3>
+            <span class="timeline-tag">最新</span>
+          </div>
+          <ul class="timeline-notes">
+            <li>首个发布版本</li>
+            <li>完整的一楼房间、门外空地与圣所场景</li>
+            <li>近战连击、按住式闪现摇杆、丧尸砸门与上楼</li>
+            <li>门与水晶耐久、昼夜循环、治疗包掉落</li>
+            <li>开始界面、控制台与多种游玩模式</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="install">
+    <div class="section-head">
+      <h2>安装</h2>
+      <p>仅支持 Android 7.0 及以上版本，安装包未上架任何应用商店。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="step-no">01</span>
+        <h3>下载 APK</h3>
+        <p>点击上方按钮获取安装包，文件名为 <code>app-release.apk</code>。</p>
+      </div>
+      <div class="step">
+        <span class="step-no">02</span>
+        <h3>允许安装</h3>
+        <p>系统可能提示来源未知，在弹窗中前往设置并允许浏览器安装应用。</p>
+      </div>
+      <div class="step">
+        <span class="step-no">03</span>
+        <h3>横屏开玩</h3>
+        <p>安装完成后启动，建议横屏握持；开始界面左下角显示当前版本号。</p>
+      </div>
+    </div>
+    <dl class="specs">
+      <div class="spec-row"><dt>运行平台</dt><dd>Android 7.0+（minSdk 24）</dd></div>
+      <div class="spec-row"><dt>屏幕方向</dt><dd>横屏锁定</dd></div>
+      <div class="spec-row"><dt>技术栈</dt><dd>Kotlin + Jetpack Compose（Material 3）</dd></div>
+      <div class="spec-row"><dt>网络需求</dt><dd>仅启动时检查更新，游戏本身可完全离线</dd></div>
+      <div class="spec-row"><dt>开源许可</dt><dd>MIT License</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer-title">末日丧尸</p>
+  <p class="footer-line">当前版本 v<span data-field="versionName">1.0.0</span> · MIT License · 全部美术资源为矢量图形与代码绘制</p>
+</footer>
+
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
